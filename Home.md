@@ -1,1 +1,1 @@
-Welcome to the Java-Demos wiki!
+Check out the available Wiki articles to the right of this page

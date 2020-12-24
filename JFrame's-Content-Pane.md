@@ -75,6 +75,14 @@ Shouldn't be an issue, right? Well.. We get an error.
 
 However, `BoxLayout` isn't aware of the content pane system - `BoxLayout` thinks `JFrame` has the layout. This causes confusion, resulting in a fail-safe error to prevent visual bugs.
 
+This can be solved by specifying the content pane as the parent for the layout.
+
+    JFrame frame = new JFrame();
+    BoxLayout layout = new BoxLayout(frame.getContentPane(), BoxLayout.X_AXIS);
+    
+    frame.setLayout(layout);
+    frame.add(new JButton());
+
 ___
 
 ## What's the solution?

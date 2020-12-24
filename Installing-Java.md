@@ -1,10 +1,12 @@
 # Download the Java Development Kit (JDK)
 
-## Jump To Instructions For...
+## Skip to Instructions
 
 >  - [OpenJDK](#downloading-openjdk)
 >  
 >  - [OracleJDK](#installing-oraclejdk) (beginner recommended)
+
+___
 
 ## OracleJDK vs OpenJDK
 

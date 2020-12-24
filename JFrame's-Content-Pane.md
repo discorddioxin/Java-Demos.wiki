@@ -88,8 +88,9 @@ ___
 ## What's the solution?
 
 Only manipulate `JFrame` if you need to really work with the frame. This includes
-  - Setting actions for the X button
-  - Adding menus
-  - Etc..
+* Setting actions for the X button
+* Setting the title
+* Adding menus
+* Etc..
 
 For everything else, you should use `frame.getContentPane()` to work with the content pane directly.

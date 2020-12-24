@@ -1,6 +1,4 @@
-# Download the Java Development Kit (JDK)
-
-## Skip to Instructions
+# Skip to Instructions
 
 >  - [OpenJDK](#downloading-openjdk)
 >  
@@ -8,7 +6,7 @@
 
 ___
 
-## OracleJDK vs OpenJDK
+# OracleJDK vs OpenJDK
 
 >  - Both
 >    - Maintained by Oracle

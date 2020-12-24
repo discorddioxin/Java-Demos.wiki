@@ -44,6 +44,11 @@ The documentation for `rootPaneCheckingEnabled` states:
 
 So not only is it almost always `true`, but it affects `setLayout` too!
 
+If we print the components of the content pane using `getContentPane()`, we will find the `JButton`.
+
+    for(Component comp : frame.getContentPane().getComponents())
+        System.out.println(comp.getClass().getSimpleName());
+
 ___
 
 ## Fighting over layouts

@@ -1,90 +1,110 @@
 # Download the Java Development Kit (JDK)
 
-You can either use the installer, or download the files and install yourself. This Wiki will cover installing the Oracle JDK.
+## Jump To Instructions For...
 
- - You can download different version of Java here: https://www.oracle.com/java/technologies/java-se-glance.html
+>  - [OpenJDK](#downloading-openjdk) (recommended)
+>  
+>  - [OracleJDK](#installing-oraclejdk)
 
- - You can have multiple versions installed at the same time; **managing/swapping different versions is explained in the Path section**.
+## OracleJDK vs OpenJDK
 
-## Using Windows Installer
+>  - Both
+>    - Maintained by Oracle
+>    - Free to use for personal development
+>    - Abide by the same specifications (JLS, JVMS)
+> 
+>  - OracleJDK
+>    - Distributed under [OTN License Agreement for Java SE](https://www.oracle.com/downloads/licenses/javase-license1.html)
+>    - Requires Java SE Subscription for long-term support (LTS)
+>      - Java 8 receives LTS without subscription until end of 2020
+>
+>  - OpenJDK
+>    - Distributed under [GPLv2+CPE](http://openjdk.java.net/legal/gplv2+ce.html)
+>    - Support up until a new version is released
+>
+> See FAQ: https://www.oracle.com/java/technologies/javase/jdk-faqs.html
+___
 
-The installer will download the JDK, but also update the proper configurations on your computer.
- - Go to: https://www.oracle.com/java/technologies/java-se-glance.html
+# Downloading OpenJDK
 
- - Select your desired version
+>**1)** Go to: https://jdk.java.net/
+>
+>   - _For older versions: https://jdk.java.net/archive/_
+>
+>**2)** Choose the **Ready for use** JDK
+>
+>**3)** Download the proper package under **Builds**
+>
+>**4)** Extract the `.zip` or `.tar.gz` to obtain folder
+>
+>**5)** Remember location of JDK folder.
+>
+>**6)** Continue onto [Installing OpenJDK](#installing-openjdk).
 
- - Go to the download page for that version
+# Installing OpenJDK
 
- - Choose the **_Windows x64 Installer_**
-   - WARNING: Choosing Windows x64 Compressed Archive will require you to perform installation manually._
+## For Windows Users
 
- - Use the default settings in the installer
-   - This will place the JDK in the Program Files of your computer
+> **1)** Move downloaded JDK folder to the `C:\Program Files\Java\` folder
+>    - _If you can't find the JDK folder, look in `C:\Users\[Your Account]\Downloads`_
+>    - _Create the `Java` folder if needed_
+>    - _I recommend creating an `OpenJDK` folder incase you want `OracleJDK` as well_
+>
+> **2)** Open Environmental Variables
+>    - _On your keyboard, press `Window + R` to open the Run tool_
+>    - _Type in `SystemPropertiesAdvanced` and hit Enter_
+>    - _Towards the bottom, click `Environmental Variables`_
+>
+> **3)** Under **System Variables**, search for the `Path` variable
+>  
+> **4)** Double click `Path` to add a new entry
+>
+> **5)** Add the following path
+>    - With `OpenJDK` folder: `C:\Program Files\Java\OpenJDK\[Your JDK Folder]\bin`
+>    - Without `OpenJDK` folder: `C:\Program Files\Java\[Your JDK Folder]\bin`
+>    - **Examples**
+>      - With `OpenJDK` folder
+>        - `C:\Program Files\Java\OpenJDK\jdk-15.0.1\bin`
+>        - `C:\Program Files\Java\OpenJDK\jdk-14.0.2\bin`
+>        - etc..
+>      - Without `OpenJDK` folder
+>        - `C:\Program Files\Java\jdk-15.0.1\bin`
+>        - `C:\Program Files\Java\jdk-14.0.2\bin`
+>        - etc..
+>    
+> **6)** **Move the path to the top with the the ^ button**
+>    - _If multiple paths (including OracleJDK) exists, the first one (top-most) will be used_
+>    - _Can move different JDK paths to the top to switch which JDK is default_
+>
+> ### [**Click here to see how to test if it worked**](#testing-java-installation)
 
-**Once installation is complete...**
+___
 
-  - Open the command prompt
+# Installing OracleJDK
 
-  - Use the following command:
+## Using the Installer
 
-```java -version```
+> **1)** Go to: https://www.oracle.com/java/technologies/javase-downloads.html
+>    - _For older versions: https://www.oracle.com/java/technologies/oracle-java-archive-downloads.html_
+>
+> **2)** Select your desired version
+>
+> **3)** Go to the download page for that version
+>
+> **4)** Choose the 64 Installer/Package
+>    - _WARNING: Choosing 64 Compressed Archive will require you to perform installation manually._
+>
+> **5)** Use the default settings in the installer
+>
+> **6)** Continue onto [Testing Java Installation](#testing-java-installation)
 
-If it displayed a version, congratulations, you've installed Java!
+___
 
-## Manual Windows Installation
+# Testing Java Installation
 
-This will download the JDK, but requires some extra work to make sure your system recognizes it.
-
-### Downloading
-
- - Go to: https://www.oracle.com/java/technologies/java-se-glance.html
-
- - Select your desired version
-
- - Go to the download page for that version
-
- - Choose the **_Windows x64 Compressed Archive_**
-
- - Select where you want the JDK to be placed - **Remember where you placed it!**
-
-   - Recommended to place in the Program Files/Java folder on your computer
-
-   - If a Java folder doesn't exist in Program Files, create one
-
-   - This part is optional
-
-### Installing
-
- - Find the path of your JDK download
-
- - Open up the `bin` folder
-
- - Save the path to this folder
-   - Should be something like `C:\Users\You\Program Files\JDK 15\bin`
-
- - Open Environmental Variables on your computer
-   - Use the shortcut `Windows + R` on your keyboard to open up the Run
-   - Type **SystemPropertiesAdvanced** then click enter
-   - Choose "Environmental Variables" towards the bottom
-
- - Under **System Variables** (bottom panel), look for the **Path** variable
-
- - Highlight the variable, click the Edit button
-
- - Click the New button
-
- - Add the path to the `bin` folder you saved earlier
-
- - **Move this entry to the top**
-
- - Click OK to close the Path window & Environmental Variables window
-
-**Test to make sure it's recognized...**
-
-  - Open the command prompt
-
-  - Use the following command:
-
-```java -version```
-
-If it displayed a version, congratulations, you've installed Java!
+>   - Open the terminal/command prompt
+>
+>   - Use the following command:
+>     - `java -version`
+>
+> If it displayed a version, you've installed Java!

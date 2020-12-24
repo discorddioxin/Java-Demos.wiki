@@ -73,7 +73,9 @@ Shouldn't be an issue, right? Well.. We get an error.
 
 `JFrame` "delegated" (passed) the layout to the content pane - the layout was added to the content pane.
 
-However, `BoxLayout` isn't aware of the content pane system - `BoxLayout` thinks `JFrame` has the layout. This causes confusion, resulting in a fail-safe error to prevent visual bugs.
+However, `BoxLayout` isn't aware of the content pane. `BoxLayout` thinks `JFrame` has the layout, because we passed it `JFrame`. But `JFrame` secretly passed the layout to the content pane.
+
+This causes confusion, resulting in a fail-safe error to prevent visual bugs.
 
 This can be solved by specifying the content pane as the parent for the layout.
 

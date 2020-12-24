@@ -42,7 +42,7 @@ The documentation for `rootPaneCheckingEnabled` states:
 >
 > This is initially false, but is **set to true when the `JFrame` is constructed**.
 
-So not only is it almost always true, but it affects `setLayout` too!
+So not only is it almost always `true`, but it affects `setLayout` too!
 
 ___
 

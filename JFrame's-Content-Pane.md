@@ -73,7 +73,7 @@ Shouldn't be an issue, right? Well.. We get an error.
 
 `JFrame` "delegated" (passed) the layout to the content pane - the layout was added to the content pane.
 
-However, `BoxLayout` thinks `JFrame` is the one using the layout, since passed it `JFrame`. But `JFrame` secretly passed the layout to the content pane, meaning `JFrame` is not the layout owner.
+However, `BoxLayout` thinks `JFrame` is the one using the layout, since we passed it `JFrame`. But `JFrame` secretly passed the layout to the content pane, meaning `JFrame` is not the layout owner.
 
 This causes confusion, resulting in a fail-safe error to prevent visual bugs.
 

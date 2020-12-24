@@ -1,4 +1,3 @@
-# JFrame's Content Pane
 ## Skip to section
 
 * **[Why it exists](#why-it-exists)**

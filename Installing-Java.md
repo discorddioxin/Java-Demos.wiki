@@ -2,7 +2,7 @@
 
 ## Jump To Instructions For...
 
->  - [OpenJDK](#downloading-openjdk) (recommended)
+>  - [OpenJDK](#downloading-openjdk)
 >  
 >  - [OracleJDK](#installing-oraclejdk) (beginner recommended)
 

@@ -57,7 +57,7 @@ ___
 
      BoxLayout layout = new BoxLayout(parent, BoxLayout.X_AXIS);
 
-You specify the component that'll use the layout, and specify which axis components should appear on.
+You specify the `parent` (component that uses the layout) and specify which `axis` components should appear on.
 
 So, what happens when we do this?
 

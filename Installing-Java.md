@@ -4,7 +4,7 @@
 
 >  - [OpenJDK](#downloading-openjdk) (recommended)
 >  
->  - [OracleJDK](#installing-oraclejdk)
+>  - [OracleJDK](#installing-oraclejdk) (beginner recommended)
 
 ## OracleJDK vs OpenJDK
 

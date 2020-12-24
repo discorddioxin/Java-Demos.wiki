@@ -9,11 +9,11 @@ ___
 
 ## Why it exists
 
-* A window has more than just components you'd want to add to it, such as a label for a title, buttons to minimize and close...
+A window has more than just components you'd want to add to it, such as a label for a title, buttons to minimize and close...
   
-  * Because of this, `JFrame` designates a `JPanel` as the **content pane** for the window - _a pane for the application's content._
+* Because of this, `JFrame` designates a `JPanel` as the **content pane** for the window - _a pane for the application's content._
   
-  * **Without understanding content panes, you can experience some strange bugs.**
+* **Without understanding content panes, you can experience some strange bugs.**
 
 ___
 

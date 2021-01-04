@@ -1,7 +1,7 @@
 # Contents
-* What is `Path` for?
-* Is `JAVA_HOME` required?
-* How would I change which Java my OS tries using?
+* [What is `Path` for?](#what-is-path-for)
+* [Is `JAVA_HOME` required?](#is-java_home-required)
+* [How would I change which Java my OS tries using?](#how-would-i-change-which-java-my-os-tries-using)
 
 ___
 

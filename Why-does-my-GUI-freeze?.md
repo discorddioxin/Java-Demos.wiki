@@ -44,7 +44,7 @@ ___
 
 # Solution
 
-### 1) Introduce a new thread to handle the long-running task
+### Introduce a new thread to handle the long-running task
 
 _There are many ways to create threads. See [Thread Objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/threads.html) and [High Level Concurrency Objects](https://docs.oracle.com/javase/tutorial/essential/concurrency/highlevel.html) (more specifically [Executors](https://docs.oracle.com/javase/tutorial/essential/concurrency/executors.html))_
 
@@ -62,7 +62,7 @@ public void yourMethod() {
 }
 ```
 
-### 1.1) Make sure any UI-related code is posted back to the UI thread
+### Make sure any UI-related code is posted back to the UI thread
 
 If your long-running task updates the UI, make sure those updates are on the UI thread.
 

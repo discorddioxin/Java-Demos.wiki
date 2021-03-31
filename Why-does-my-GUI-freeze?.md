@@ -66,6 +66,8 @@ public void yourMethod() {
 
 If your long-running task updates the UI, make sure those updates are on the UI thread.
 
+* Example Code
+
 ```java
 public void yourMethod() {
     Thread thread = new Thread(() -> {
@@ -82,7 +84,7 @@ public void yourMethod() {
 }
 ```
 
-* **Swing**
+* **Swing Solution**
 
 ```java
 for(long l = 0; l < Long.MAX_VALUE; l++) {
@@ -100,7 +102,7 @@ for(long l = 0; l < Long.MAX_VALUE; l++) {
 
 ~ `invokeAndWait` will do the same, but will block the current thread until the queued code is executed
 
-* **JavaFX**
+* **JavaFX Solution**
 
 ```java
 for(long l = 0; l < Long.MAX_VALUE; l++) {

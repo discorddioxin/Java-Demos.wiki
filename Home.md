@@ -1,7 +1,14 @@
 # Troubleshooting
 
-## Swing/JavaFX
+### Swing/JavaFX
 
-* [**[Swing/JavaFX]** Why does my GUI freeze?](https://github.com/discorddioxin/Java-Demos/wiki/Why-does-my-GUI-freeze%3F)
+* [**[Swing/JavaFX]** Why does my GUI freeze?](https://github.com/discorddioxin/Java-Demos/wiki/Why-does-my-GUI-freeze)
 
 # Tools
+
+
+# Information
+
+### Swing/JavaFX
+
+* [**[Swing]** JFrame's Content Pane](https://github.com/discorddioxin/Java-Demos/wiki/JFrame's-Content-Pane)

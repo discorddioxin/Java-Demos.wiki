@@ -1,8 +1,8 @@
 # Contents
-* **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
-* **[Diagnosing](#diagnosing)**
-* **[Solution](#solution)**
-* **[Workers](#workers)**
+> * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
+> * **[Diagnosing](#diagnosing)**
+> * **[Solution](#solution)**
+> * **[Workers](#workers)**
 ___
 
 # Why does my GUI freeze?

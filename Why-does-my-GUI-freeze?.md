@@ -1,5 +1,5 @@
 # Contents
-> * Code Demos
+> * [Code Demos](#code-demos)
 > * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
 > * **[Diagnosing](#diagnosing)**
 > * **[Solution](#solution)**

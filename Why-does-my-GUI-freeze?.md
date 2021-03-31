@@ -151,3 +151,15 @@ public void actionPerformed(ActionEvent e) {
 ```
 
 WARNING: If using primitives, autoboxing could cause performance overhead. Use the system which best suits your program's needs.
+
+* **JavaFX:** `Worker`
+
+~ `Task`
+```java
+code example
+```
+~ `Service`
+
+```java
+code example
+```

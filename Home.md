@@ -17,6 +17,6 @@
 
 * [Installing Java](https://github.com/discorddioxin/Java-Demos/wiki/Installing-Java)
 
-### Swing/JavaFX
+### GUI
 
 * [**[Swing]** JFrame's Content Pane](https://github.com/discorddioxin/Java-Demos/wiki/JFrame's-Content-Pane)

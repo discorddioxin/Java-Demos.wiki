@@ -1,13 +1,13 @@
-## Skip to section
+# Content
 
-* **[Why it exists](#why-it-exists)**
-* **[Adding to `JFrame`.. Or are we?](#adding-to-jframe)**
-* **[Fighting over layouts](#fighting-over-layouts)**
-* **[What's the solution?](#whats-the-solution)**
+> * **[Why it exists](#why-it-exists)**
+> * **[Adding to `JFrame`.. Or are we?](#adding-to-jframe)**
+> * **[Fighting over layouts](#fighting-over-layouts)**
+> * **[What's the solution?](#whats-the-solution)**
 
 ___
 
-## Why it exists
+# Why it exists
 
 A window has more than just components you'd want to add to it, such as a label for a title, buttons to minimize and close...
   
@@ -17,7 +17,7 @@ A window has more than just components you'd want to add to it, such as a label 
 
 ___
 
-## Adding to `JFrame`.. Or are we?
+# Adding to `JFrame`.. Or are we?
 
 If we added a `JButton` to the frame, then printed out all the components the `JFrame` consists of, you would expect to see a `JButton`.
 
@@ -51,7 +51,7 @@ If we print the components of the content pane using `getContentPane()`, we will
 
 ___
 
-## Fighting over layouts
+# Fighting over layouts
 
 `BoxLayout` is a very simple layout.
 
@@ -87,7 +87,7 @@ This can be solved by specifying the content pane as the parent for the layout.
 
 ___
 
-## What's the solution?
+# What's the solution?
 
 Only manipulate `JFrame` if you need to really work with the frame. This includes
 * Setting actions for the X button

@@ -1,8 +1,15 @@
 # Contents
+> * Code Demos
 > * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
 > * **[Diagnosing](#diagnosing)**
 > * **[Solution](#solution)**
 > * **[Workers](#workers)**
+___
+
+# Code Demos
+
+UC
+
 ___
 
 # Why does my GUI freeze?

@@ -1,13 +1,8 @@
 # Contents
 * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
 * **[Diagnosing](#diagnosing)**
-* **[Swing Solution](#why-does-my-gui-freeze)**
-  * [New Thread + SwingUtilities.invoke](#new-thread--swingutilitiesinvoke)
-  * [SwingWorker](#swingworker)
-
-* **[JavaFX Solution]()**
-  * New Thread + Platform.run
-  * Task
+* **[Solution](#solution)**
+* **[Workers](#workers)**
 ___
 
 # Why does my GUI freeze?
@@ -84,7 +79,8 @@ public void yourMethod() {
     });
 
     thread.start();
-}```
+}
+```
 
 * **Swing**
 
@@ -97,7 +93,8 @@ for(long l = 0; l < Long.MAX_VALUE; l++) {
             // update UI to display value
         });
     }
-}```
+}
+```
 
   * `invokeLater` will put your code at the end of the queue
   * `invokeAndWait` will do the same, but will block the current thread until the queued code is executed

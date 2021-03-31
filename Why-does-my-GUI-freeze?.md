@@ -96,10 +96,27 @@ for(long l = 0; l < Long.MAX_VALUE; l++) {
 }
 ```
 
-  * `invokeLater` will put your code at the end of the queue
-  * `invokeAndWait` will do the same, but will block the current thread until the queued code is executed
+~ `invokeLater` will put your code at the end of the queue
+
+~ `invokeAndWait` will do the same, but will block the current thread until the queued code is executed
 
 * **JavaFX**
+
+```java
+for(long l = 0; l < Long.MAX_VALUE; l++) {
+    if(l % 31 == 0) {
+        long displayValue = l; // variable must be effectively final
+            
+        Platform.runLater(() -> {
+            // update UI to display value
+        });
+    }
+}
+```
+
+~ `runLater` will put your code at the end of the queue
+
+~ There is no `runAndWait` - you must implement this yourself
 
 ___
 

@@ -142,7 +142,7 @@ ___
 
 If your long-running code updates the UI frequently, you should use a worker
 
-* **Swing:** `SwingWorker`
+### Swing: `SwingWorker`
 
 ```java
 public void actionPerformed(ActionEvent e) {
@@ -168,12 +168,12 @@ public void actionPerformed(ActionEvent e) {
 
 WARNING: If using primitives, autoboxing could cause performance overhead. Use the system which best suits your program's needs.
 
-* **JavaFX:** `Worker`
+### JavaFX: `Worker`
 
-~ `Task`
+* `Task`
 
 <ins>**TODO**</ins>
 
-~ `Service`
+* `Service`
 
 <ins>**TODO**</ins>

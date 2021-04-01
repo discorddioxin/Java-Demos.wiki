@@ -8,15 +8,15 @@ ___
 
 # Code Demos
 
-* **Swing**
-
-  * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
-  * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
-  * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
-
-* **JavaFX**
-
-  * <ins>**TODO**</ins> - Create & include code examples for `FXApplicationThreadBlockDemo`, `FXApplicationThreadDemo`, `TaskDemo`, and `ServiceDemo`
+### Swing
+> 
+>   * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+>   * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+>   * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
+> 
+### JavaFX
+> 
+>   * <ins>**TODO**</ins> - Create & include code examples for `FXApplicationThreadBlockDemo`, `FXApplicationThreadDemo`, `TaskDemo`, and `ServiceDemo`
 ___
 
 # Why does my GUI freeze?

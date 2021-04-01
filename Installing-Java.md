@@ -50,7 +50,6 @@ ___
 1) **Move downloaded JDK folder to the `C:\Program Files\Java\` folder**
      - _If you can't find the JDK folder, look in `C:\Users\[Your Account]\Downloads`_
      - _Create the `Java` folder if needed_
-     - _I recommend creating an `OpenJDK` folder incase you want `OracleJDK` as well_
 
 2) **Open Environmental Variables**
      - _On your keyboard, press `Window + R` to open the Run tool_
@@ -62,20 +61,14 @@ ___
 4) **Double click `Path` to add a new entry**
 
 5) **Add the following path**
-     - With `OpenJDK` folder: `C:\Program Files\Java\OpenJDK\[Your JDK Folder]\bin`
      - Without `OpenJDK` folder: `C:\Program Files\Java\[Your JDK Folder]\bin`
      - **Examples**
-       - With `OpenJDK` folder
-         - `C:\Program Files\Java\OpenJDK\jdk-15.0.1\bin`
-         - `C:\Program Files\Java\OpenJDK\jdk-14.0.2\bin`
-         - etc..
-       - Without `OpenJDK` folder
          - `C:\Program Files\Java\jdk-15.0.1\bin`
          - `C:\Program Files\Java\jdk-14.0.2\bin`
          - etc..
     
 6) **Move the path to the top with the the ^ button**
-    - _If multiple paths (including OracleJDK) exists, the first one (top-most) will be used_
+    - _If multiple paths exists, the first one (top-most) will be used_
     - _Can move different JDK paths to the top to switch which JDK is default_
 
 ### [**Click here to see how to test if it worked**](#testing-java-installation)

@@ -1,5 +1,5 @@
 # Contents
-> * [Code Demos](#code-demos)
+> * **[Code Demos](#code-demos)**
 > * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
 > * **[Diagnosing](#diagnosing)**
 > * **[Solution](#solution)**
@@ -8,8 +8,15 @@ ___
 
 # Code Demos
 
-UC
+* **Swing**
 
+  * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+  * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+  * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
+
+* **JavaFX**
+
+  * <ins>**TODO**</ins> - Create & include code examples for `FXApplicationThreadBlockDemo`, `FXApplicationThreadDemo`, `TaskDemo`, and `ServiceDemo`
 ___
 
 # Why does my GUI freeze?
@@ -78,13 +85,9 @@ If your long-running task updates the UI, make sure those updates are on the UI 
 ```java
 public void yourMethod() {
     Thread thread = new Thread(() -> {
-        for(long l = 0; l < Long.MAX_VALUE; l++) {
-            if(l % 31 == 0) {
-            
+        for(long l = 0; l < Long.MAX_VALUE; l++)
+            if(l % 31 == 0)
                 // update UI to display value of l
-
-            }
-        }
     });
 
     thread.start();
@@ -127,11 +130,17 @@ for(long l = 0; l < Long.MAX_VALUE; l++) {
 
 ~ There is no `runAndWait` - you must implement this yourself
 
+### This still won't work for high-throughput logic!
+
+Introducing a new thread helps, but a new problem arises: we are putting too many events into the EDT's queue
+
+This will only work if you don't update the UI frequently
+
 ___
 
 ## Workers
 
-If your long-running code updates the UI, you should use a worker
+If your long-running code updates the UI frequently, you should use a worker
 
 * **Swing:** `SwingWorker`
 
@@ -141,11 +150,11 @@ public void actionPerformed(ActionEvent e) {
     SwingWorker<Void, Long> worker = new SwingWorker() {
 
         protected Void doInBackground() {
-            for(long l = 0; l < Long.MAX_VALUE; l++) {
-                if(l % 31 == 0) {
+            for(long l = 0; l < Long.MAX_VALUE; l++)
+                if(l % 31 == 0)
                     publish(l);
-                }
-            }
+            
+            return null;
         }
 
         protected void process(List<Long> items) {
@@ -162,11 +171,9 @@ WARNING: If using primitives, autoboxing could cause performance overhead. Use t
 * **JavaFX:** `Worker`
 
 ~ `Task`
-```java
-code example
-```
+
+<ins>**TODO**</ins>
+
 ~ `Service`
 
-```java
-code example
-```
+<ins>**TODO**</ins>

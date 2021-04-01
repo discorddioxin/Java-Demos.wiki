@@ -51,22 +51,24 @@ Open the terminal/command prompt on your machine
 echo %path%
 ```
 
+TODO - Include UI view
+
 * **Linux & Mac** _(case sensitive)_
 
 ```
 $PATH
 ```
 
-### Understanding Path
-
-
-
-
+TODO - Include scoping
 
 ___
 
 # `JAVA_HOME`
 
+TODO - Explain why JAVA_HOME is required by some programs
+
 ___
 
 # How would I change which Java my OS tries using?
+
+TODO - Explain path priority

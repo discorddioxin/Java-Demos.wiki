@@ -20,7 +20,7 @@ ___
 > * [fx/appthread/**FXApplicationThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadBlockDemo.java)
 > * [fx/appthread/**FXApplicationThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadDemo.java)
 > * [fx/worker/**TaskDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/worker/TaskDemo.java)
->   * <ins>**TODO**</ins> - Create & include code example for `ServiceDemo`
+> * <ins>**TODO**</ins> - Create & include code example for `ServiceDemo`
 ___
 
 # Why does my GUI freeze?

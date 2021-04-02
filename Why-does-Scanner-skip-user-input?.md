@@ -9,9 +9,9 @@ ___
 
 # Code Demos
 
-* scanner/**ScannerNextLineIssueDemo**
+* [scanner/**ScannerNextLineIssueDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineIssueDemo.java)
 
-* scanner/**cannerNextLineFixDemo**
+* [scanner/**cannerNextLineFixDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineFixDemo.java)
 
 ___
 

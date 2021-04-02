@@ -54,7 +54,7 @@ ___
 
 Notice the extra `\n` characters that were added? 
 
-**When the user presses <kbd>Enter</kbd> or <kbd>Return</kbd> to submit data via console**
+**When the user presses <kbd>Enter</kbd> or <kbd>Return</kbd> to submit data via console, `\n` get added after the input**
 
 **The only method capable of consuming `\n` by default is `nextLine()`**
 

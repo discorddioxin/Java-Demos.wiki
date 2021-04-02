@@ -84,7 +84,7 @@ Let's see how `Scanner` is processing input:
 
 * **Step 3:** Reading the sentence **(!! This is where the issue occurs !!)**
 
-  * Buffer before: \nHello World\n`
+  * Buffer before: `\nHello World\n`
 
   * Operation: `nextLine()` - _consumes everything from the beginning, up to the next `\n`
 

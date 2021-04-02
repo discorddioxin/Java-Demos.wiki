@@ -10,13 +10,17 @@ ___
 
 ### Swing
 > 
->   * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
->   * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
->   * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
-> 
+> * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+> * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+> * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
+>
+
 ### JavaFX
 > 
->   * <ins>**TODO**</ins> - Create & include code examples for `FXApplicationThreadBlockDemo`, `FXApplicationThreadDemo`, `TaskDemo`, and `ServiceDemo`
+> * [fx/appthread/**FXApplicationThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadBlockDemo.java)
+> * [fx/appthread/**FXApplicationThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadDemo.java)
+> * [fx/worker/**TaskDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/worker/TaskDemo.java)
+>   * <ins>**TODO**</ins> - Create & include code example for `ServiceDemo`
 ___
 
 # Why does my GUI freeze?

@@ -74,7 +74,7 @@ Let's see how `Scanner` is processing input:
 
 * **Step 2:** Reading the 2nd number
 
-  * Buffer before: `\n2\nHello World\n1
+  * Buffer before: `\n2\nHello World\n1`
 
   * Operation: `nextInt()` - _looks for the next available number, consumes it_
 

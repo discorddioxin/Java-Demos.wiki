@@ -1,6 +1,6 @@
 # Contents
 
-> * Code Demos
+> * [Code Demos](#code-demos)
 > * [Reproducing the issue](#reproducing-the-issue)
 > * [Pressing Enter is the issue](#pressing-enter-is-the-issue)
 > * [Solution](#solution)

@@ -9,7 +9,9 @@ ___
 
 # Code Demos
 
-UC
+* scanner/**ScannerNextLineIssueDemo**
+
+* scanner/**cannerNextLineFixDemo**
 
 ___
 

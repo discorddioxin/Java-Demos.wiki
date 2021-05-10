@@ -103,6 +103,6 @@ ___
 
 # Code Demos
 
-* [scanner/**ScannerNextLineIssueDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineIssueDemo.java)
-
-* [scanner/**ScannerNextLineFixDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineFixDemo.java)
+> * [scanner/**ScannerNextLineIssueDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineIssueDemo.java)
+> 
+> * [scanner/**ScannerNextLineFixDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineFixDemo.java)

@@ -1,23 +1,15 @@
 # Contents
 
-> * [Code Demos](#code-demos)
 > * [Reproducing the issue](#reproducing-the-issue)
 > * [Pressing Enter is the issue](#pressing-enter-is-the-issue)
 > * [Solution](#solution)
-
-___
-
-# Code Demos
-
-* [scanner/**ScannerNextLineIssueDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineIssueDemo.java)
-
-* [scanner/**ScannerNextLineFixDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineFixDemo.java)
+> * [Code Demos](#code-demos)
 
 ___
 
 # Reproducing the issue
 
-A `\n` character is added at the end of everything you submit via Enter. Given the input:
+Given the input:
 
 ```
 1
@@ -31,7 +23,7 @@ This will be buffered as
 1\n2\nHello World\n
 ```
 
-Writing a `Scanner` to read the data
+Writing a `Scanner` to read the data:
 
 ```java
 Scanner scanner = new Scanner(System.in);
@@ -48,11 +40,24 @@ The code above will print
 2
 ```
 
-### What happened to Hello World?
-
 ___
 
-# Pressing "Enter/Return" is the issue
+# Solution
+
+Add a dummy `nextLine()` after the last non-`nextLine()` call.
+
+```java
+Scanner scanner = new Scanner(System.in);
+
+System.out.println(scanner.nextInt());
+System.out.println(scanner.nextInt());
+scanner.nextLine(); // dummy call
+
+System.out.println(scanner.nextLine());
+```
+___
+
+# Pressing "Enter" is the issue
 
 Notice the extra `\n` characters that were added? 
 
@@ -94,11 +99,10 @@ Let's see how `Scanner` is processing input:
 
   * Buffer After: `Hello World\n`
 
-### Calling `nextInt()` leaves a `\n` in the buffer
-
-### `nextLine()` will consume it, instead of what you were expecting
 ___
 
-# Solution
+# Code Demos
 
-UC
+* [scanner/**ScannerNextLineIssueDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineIssueDemo.java)
+
+* [scanner/**ScannerNextLineFixDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/scanner/ScannerNextLineFixDemo.java)

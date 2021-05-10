@@ -1,8 +1,8 @@
 # Contents
 
 > * [Reproducing the issue](#reproducing-the-issue)
-> * [Pressing Enter is the issue](#pressing-enter-is-the-issue)
 > * [Solution](#solution)
+> * [Pressing Enter is the issue](#pressing-enter-is-the-issue)
 > * [Code Demos](#code-demos)
 
 ___

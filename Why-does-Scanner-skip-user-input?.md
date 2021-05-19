@@ -40,6 +40,7 @@ The code above will print
 2
 ```
 
+"Hello World" did not print.
 ___
 
 # Solution

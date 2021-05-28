@@ -1,40 +1,26 @@
 # Contents
-> * **[Code Demos](#code-demos)**
-> * **[Why does my GUI freeze?](#why-does-my-gui-freeze)**
-> * **[Diagnosing](#diagnosing)**
-> * **[Solution](#solution)**
-> * **[Workers](#workers)**
-___
+> * [Why does my GUI freeze?](#why-does-my-gui-freeze)
+> * [Diagnosing](#diagnosing)
+> * [Solution](#solution)
+> * [Workers](#workers)
+> * [Code Demos](#code-demos)
 
-# Code Demos
-
-### Swing
-> 
-> * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
-> * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
-> * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
->
-
-### JavaFX
-> 
-> * [fx/appthread/**FXApplicationThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadBlockDemo.java)
-> * [fx/appthread/**FXApplicationThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadDemo.java)
-> * [fx/worker/**TaskDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/worker/TaskDemo.java)
-> * <ins>**TODO**</ins> - Create & include code example for `ServiceDemo`
 ___
 
 # Why does my GUI freeze?
 
-Event handler/listener methods run on a UI Thread
+When an event happens, like a button click event, a long-running task may need to be performed
+  - **Processing large data sets** - _large collections or databases_
+  - **Performing operations that block** - _typically IO operations_
+  - **IO operations** - _reading files or loading network data_
+
+<ins>**If the long-running task is executed on the UI thread, your program may freeze.**</ins>
+
+Event listener methods run on a UI Thread
   * [Event Dispatch Thread](https://docs.oracle.com/javase/tutorial/uiswing/concurrency/dispatch.html) for Swing 
   * [FX Application Thread](https://docs.oracle.com/javafx/2/threads/jfxpub-threads.htm) for JavaFX 
 
-When a user clicks a button, a long-running task may need to be performed
-  - **IO operations** - _reading files or loading network data_
-  - **Processing large data sets** - _large collections or databases_
-  - **Performing operations that block** - _typically IO operations_
-
-<ins>**If the long-running task is executed on the UI thread, your program may freeze;**</ins> Your events will be placed in a queue. _If you block up the queue, other events such as rendering will have to wait._
+Your events will be placed in a queue. _If you block up the queue, other events such as rendering will have to wait._
 
 ___
 
@@ -42,7 +28,9 @@ ___
 
 The following methods can determine if your code is ran on a UI thread
 
-* **Swing:** `SwingUtilities.isEventDispatchThread()` - returns `true` if on the Event Dispatch Thread (EDT)
+* **Swing:** [`SwingUtilities.isEventDispatchThread()`](https://docs.oracle.com/en/java/javase/16/docs/api/java.desktop/javax/swing/SwingUtilities.html#isEventDispatchThread())
+
+  * returns `true` if on the Event Dispatch Thread (EDT)
 
 ```java
 public void actionPerformed(ActionEvent e) {
@@ -50,7 +38,9 @@ public void actionPerformed(ActionEvent e) {
 }
 ```
 
-* **JavaFX:** `Platform.isFxApplicationThread()` - returns `true` if on FX Application Thread
+* **JavaFX:** [`Platform.isFxApplicationThread()`](https://openjfx.io/javadoc/16/javafx.graphics/javafx/application/Platform.html#isFxApplicationThread())
+
+  * returns `true` if on FX Application Thread
 
 ```java
 public void handle(ActionEvent event) {
@@ -181,3 +171,21 @@ WARNING: If using primitives, autoboxing could cause performance overhead. Use t
 * `Service`
 
 <ins>**TODO**</ins>
+
+___
+
+# Code Demos
+
+### Swing
+> 
+> * [swing/edt/**EventDispatchThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+> * [swing/edt/**EventDispatchThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/edt/EventDispatchThreadBlockDemo.java)
+> * [swing/worker/**SwingWorkerDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/swing/worker/SwingWorkerDemo.java)
+>
+
+### JavaFX
+> 
+> * [fx/appthread/**FXApplicationThreadBlockDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadBlockDemo.java)
+> * [fx/appthread/**FXApplicationThreadDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/appthread/FXApplicationThreadDemo.java)
+> * [fx/worker/**TaskDemo**](https://github.com/discorddioxin/Java-Demos/blob/master/fx/worker/TaskDemo.java)
+> * <ins>**TODO**</ins> - Create & include code example for `ServiceDemo`

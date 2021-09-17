@@ -60,9 +60,9 @@ ___
 
 # Pressing "Enter" is the issue
 
-Notice the extra `\n` characters that were added? 
+Notice the extra `\n` characters? 
 
-**When the user presses <kbd>Enter</kbd> or <kbd>Return</kbd> to submit data via console, `\n` get added after the input**
+**When the user presses <kbd>Enter</kbd> to submit data, `\n` gets added after the input**
 
 **The only method capable of consuming `\n` by default is `nextLine()`**
 

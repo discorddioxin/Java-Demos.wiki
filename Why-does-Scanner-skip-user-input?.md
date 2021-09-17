@@ -86,7 +86,7 @@ Let's see how `Scanner` is processing input:
 
   * Operation: `nextInt()` - _looks for the next available number, consumes it_
 
-  * Value Consumed: `2`
+  * Value Consumed: `2` - _the `\n` before it gets removed_
 
   * Buffer After: `\nHello World\n`
 

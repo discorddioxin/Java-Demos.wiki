@@ -17,12 +17,6 @@ Given the input:
 Hello World
 ```
 
-This will be buffered as
-
-```
-1\n2\nHello World\n
-```
-
 Writing a `Scanner` to read the data:
 
 ```java

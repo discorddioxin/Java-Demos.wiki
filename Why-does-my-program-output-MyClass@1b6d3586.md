@@ -97,6 +97,13 @@ class MyClass {
 }
 ```
 
+You may now print your object as expected
+
+```java
+MyClass instance = new MyClass();
+System.out.println(instance);
+```
+
 ### Array
 
 Use `Arrays.toString` to convert the array to a `String`

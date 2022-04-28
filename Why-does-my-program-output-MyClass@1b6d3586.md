@@ -6,6 +6,8 @@ ___
 
 # Reproducing the issue
 
+### Custom class
+
 Given the class
 
 ```java
@@ -38,10 +40,33 @@ Results in output similar to the following
 ```
 MyClass@1b6d3586
 ```
+<sup>_(Or something similar)_</sup>
+
+### Array
+
+Given the array
+
+```java
+String[] array = { "one", "two" };
+```
+
+Attempting to print the arary
+
+```java
+System.out.println(array);
+```
+
+Results in the following:
+```
+[Ljava.lang.String;@e9e54c2
+```
+<sup>_(Or something similar)_</sup>
 
 ___
 
 # Solution
+
+### Custom class
 
 Override the `toString()` method in `MyClass`
 
@@ -66,4 +91,13 @@ class MyClass {
         return textData + " " + numberData;
     }
 }
+```
+
+### Array
+
+Use `Arrays.toString` to convert the array to a `String`
+
+```java
+String s = Arrays.toString(array);
+System.out.println(s);
 ```

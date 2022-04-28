@@ -1,16 +1,16 @@
 # Contents
-> * [Reproducing the issue](#reproducing-the-issue)
->   * [Custom class](#custom-class)
->   * [Array](#array)
-> * [Solution](#solution)
->   * [Custom class](#custom-class-1)
->   * [Array](#array-1)
+> * [Custom class](#custom-class)
+>   * [Reproducing the issue](#reproducing-the-issue)
+>   * [Solution](#solution)
+> * [Array](#array)
+>   * [Reproducing the issue](#reproducing-the-issue-1)
+>   * [Solution](#solution-1)
 
 ___
 
-# Reproducing the issue
+# Custom class
 
-### Custom class
+## Reproducing the issue
 
 Given the class
 
@@ -46,31 +46,7 @@ MyClass@1b6d3586
 ```
 <sup>_(Or something similar)_</sup>
 
-### Array
-
-Given the array
-
-```java
-String[] array = { "one", "two" };
-```
-
-Attempting to print the arary
-
-```java
-System.out.println(array);
-```
-
-Results in the following:
-```
-[Ljava.lang.String;@e9e54c2
-```
-<sup>_(Or something similar)_</sup>
-
-___
-
-# Solution
-
-### Custom class
+## Solution
 
 Override the `toString()` method in `MyClass`
 
@@ -104,7 +80,31 @@ MyClass instance = new MyClass();
 System.out.println(instance);
 ```
 
-### Array
+___
+
+# Array
+
+## Reproducing the issue
+
+Given the array
+
+```java
+String[] array = { "one", "two" };
+```
+
+Attempting to print the arary
+
+```java
+System.out.println(array);
+```
+
+Results in the following:
+```
+[Ljava.lang.String;@e9e54c2
+```
+<sup>_(Or something similar)_</sup>
+
+## Solution
 
 Use `Arrays.toString` to convert the array to a `String`
 

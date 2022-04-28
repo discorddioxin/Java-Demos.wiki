@@ -1,6 +1,10 @@
 # Contents
 > * [Reproducing the issue](#reproducing-the-issue)
+>   * [Custom class](#custom-class)
+>   * [Array](#array)
 > * [Solution](#solution)
+>   * [Custom class](#custom-class-1)
+>   * [Array](#array-1)
 
 ___
 

@@ -1,9 +1,12 @@
-If `x` and `y` are the same type, equal results are produced.
+If `x` and `y` are the same type:
 
 ```java
 int x = 10;
 int y = 10;
+```
+Both operations proceed without error:
 
+```java
 x += y;
 x = x + y;
 

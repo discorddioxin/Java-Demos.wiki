@@ -36,7 +36,7 @@ There are 3 main topics involved here:
 
 ## Integer Operations
 
-`x + y` is an **Integer Operation**, using a _numerical operator_.
+`x + y` is an **Integer Operation**. It uses a _numerical operator_.
 
 What does the JLS have to say about it?
 

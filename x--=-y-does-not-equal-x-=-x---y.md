@@ -22,7 +22,7 @@ x = x + y; // ERROR
 
 # *How? Why?*
 
-There are 3 main topics involved here..
+There are 3 main topics involved here:
 
 - [**Integer Operations** - *JLS §4.2.2*](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.2)
 - [**Simple Assignment Operations** - *JLS §15.26.1*](https://docs.oracle.com/javase/specs/jls/se19/html/jls-15.html#jls-15.26.1)

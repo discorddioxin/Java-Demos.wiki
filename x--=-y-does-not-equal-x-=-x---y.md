@@ -38,7 +38,7 @@ There are 3 main topics involved here:
 What does the JLS have to say about it?
 
 > The Java programming language provides a number of operators that act on integral values:
-> - The numerical operators, which **result in a value of type `int` or `long`**:
+> - The *numerical operators*, which **result in a value of type `int` or `long`**:
 >   - The additive operators + and -
 > 
 > [<sup>*JLS §4.2.2 - Integer Operations*</sup>](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.2)

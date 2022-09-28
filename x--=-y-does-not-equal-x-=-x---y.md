@@ -29,7 +29,7 @@ There are 3 main topics involved here:
   - [**Assignment Contexts** - *JLS §5.2*](https://docs.oracle.com/javase/specs/jls/se19/html/jls-5.html#jls-5.2)
 - [**Compound Assignment Operations** - *JLS §15.26.2*](https://docs.oracle.com/javase/specs/jls/se19/html/jls-15.html#jls-15.26.2)
 
-To understand the error, you must understand these topics.
+**To understand the error, you must understand these topics.**
 
 ## Integer Operations
 

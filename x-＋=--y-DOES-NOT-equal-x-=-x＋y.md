@@ -56,7 +56,7 @@ This is true, _for [integral types](https://docs.oracle.com/javase/specs/jls/se1
 > 
 > [<sup>*JLS §4.2.1 - Integral Types and Values*</sup>](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.1)
 
-If using a _floating point type_, such as `float` or `double`, the result would be a floating point value.
+If using a _[floating point type](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.3)_, such as `float` or `double`, the result would be a floating point value.
 
 > If at least one of the operands to a binary operator is of floating-point type, then the operation is a floating-point operation, **even if the other operand is integral**.
 > 

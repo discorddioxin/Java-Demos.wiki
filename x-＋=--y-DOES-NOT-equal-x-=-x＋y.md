@@ -45,7 +45,7 @@ What does the JLS have to say about it?
 
 ### Addition always returns an `int` or `long`??
 
-This is true, _for [integeral types](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.1)_.
+This is true, _for [integral types](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.1)_.
 
 > The values of the **integral types** are integers in the following ranges:
 > - For `byte`, from -128 to 127, inclusive

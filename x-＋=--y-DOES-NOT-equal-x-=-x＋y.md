@@ -1,4 +1,4 @@
-If `x` and `y` are the same type, equal results are produced.
+> If `x` and `y` are the same type, equal results are produced.
 
 ```java
 int x = 10;
@@ -45,7 +45,16 @@ What does the JLS have to say about it?
 
 ### Addition always returns an `int` or `long`??
 
-This is true, _for integer operations_.
+This is true, _for [integer types](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.1)_.
+
+> The values of the **integral types** are integers in the following ranges:
+> - For `byte`, from -128 to 127, inclusive
+> - For `short`, from -32768 to 32767, inclusive
+> - For `int`, from -2147483648 to 2147483647, inclusive
+> - For `long`, from -9223372036854775808 to 9223372036854775807, inclusive
+> - For `char`, from '\u0000' to '\uffff' inclusive, that is, from 0 to 65535
+> 
+> [<sup>*JLS §4.2.1 - Integral Types and Values*</sup>](https://docs.oracle.com/javase/specs/jls/se19/html/jls-4.html#jls-4.2.1)
 
 If using a _floating point type_, such as `float` or `double`, the result would be a floating point value.
 

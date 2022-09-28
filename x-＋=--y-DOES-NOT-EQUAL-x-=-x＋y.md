@@ -1,4 +1,4 @@
-> If `x` and `y` are the same type, equal results are produced.
+If `x` and `y` are the same type, equal results are produced.
 
 ```java
 int x = 10;
